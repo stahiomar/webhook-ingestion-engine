@@ -1,0 +1,45 @@
+{
+  "deliveries": {
+    "d1": {
+      "finding_id": "f1",
+      "status": "open",
+      "tenant": "north",
+      "version": 2
+    },
+    "d2": {
+      "finding_id": "f1",
+      "status": "resolved",
+      "tenant": "north",
+      "version": 1
+    },
+    "d3": {
+      "finding_id": "f1",
+      "status": "resolved",
+      "tenant": "north",
+      "version": 3
+    },
+    "d6": {
+      "finding_id": "f2",
+      "status": "open",
+      "tenant": "north",
+      "version": 1
+    },
+    "d7": {
+      "finding_id": "f1",
+      "status": "open",
+      "tenant": "north",
+      "version": 3
+    }
+  },
+  "findings": {
+    "f1": {
+      "status": "resolved",
+      "version": 3
+    },
+    "f2": {
+      "status": "open",
+      "version": 1
+    }
+  },
+  "tenant": "north"
+}
